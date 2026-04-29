@@ -1,29 +1,23 @@
-# Sistema de Controle de Empréstimo de Ferramentas
+# 📚 Tool Rental Management API - Wiki
 
-Aplicação para gerenciamento de locação de equipamentos.
+Bem-vindo à documentação da API de gerenciamento de aluguel de ferramentas.
 
----
+## 📌 Visão geral
 
-## 📌 Produto
-- [Visão Geral](./Visao-Geral)
-- [Épicos](./Epicos)
-- [User Stories](./User-Stories)
-- [Regras de Negócio](./Regras-de-Negocio)
-- [Fluxos do Sistema](./Fluxos-do-Sistema)
-- [Roadmap](./Roadmap)
+Esta API permite:
 
----
-
-## 🧪 Qualidade (QA)
-- [Estratégia de Testes](./Estrategia-de-Testes)
-- [Plano de Testes](./Plano-de-Testes)
-- [Casos de Teste](./Casos-de-Teste)
-- [Critérios de Aceitação](./Criterios-de-Aceitacao)
-- [Riscos e Mitigações](./Riscos-e-Mitigacoes)
+- Autenticação de usuários
+- Gerenciamento de ferramentas
+- Controle de disponibilidade
+- Criação de reservas
+- Validação de regras de negócio
 
 ---
 
-## 🏗️ Técnico
+## 🔗 Seções
+
 - [Arquitetura](./Arquitetura)
-- [Modelo de Dados](./Modelo-de-Dados)
-- [Padrões de Desenvolvimento](./Padroes-de-Desenvolvimento)
+- [Autenticação](./Autenticacao)
+- [Ferramentas](./Ferramentas)
+- [Reservas](./Reservas)
+- [Regras de Negócio](./Regras-de-Negocio)
