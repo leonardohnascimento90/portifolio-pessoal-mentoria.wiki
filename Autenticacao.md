@@ -13,8 +13,3 @@ POST /auth/login
   "username": "admin",
   "password": "password"
 }
-
-{
-  "autenticado": true,
-  "token": "JWT_TOKEN"
-}
