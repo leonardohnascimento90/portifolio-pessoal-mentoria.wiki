@@ -228,23 +228,18 @@ Copie este modelo para novos registros:
 **Identificador:** DEF-[ID]  
 **Título:** [Descrição clara]
 
-**Resultado Esperado:**  
-[Comportamento esperado]
+**Resultado Esperado:** [Comportamento conforme RN]
 
-**Resultado Atual:**  
-[Comportamento observado]
+**Resultado Atual:** [Comportamento observado]
 
 **Prioridade:** [Alta / Média / Baixa]  
 **Severidade:** [Crítica / Alta / Média / Baixa]
-
-**Evidências:**  
-[Logs, endpoints, prints, outputs]
 
 **Rastreabilidade:**
 - Caso de Teste: [ID]
 - Regra de Negócio: [RN]
 
-**Status:** Aberto  
+**Status:** Aberto
 
 ---
 
