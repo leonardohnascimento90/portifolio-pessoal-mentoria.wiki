@@ -222,7 +222,7 @@ Authorization: Bearer <token>
 Copie este modelo para novos registros:
 
 ---
-
+```bash
 ### Defeito #[ID] - [Título breve]
 
 **Identificador:** DEF-[ID]  
@@ -240,7 +240,7 @@ Copie este modelo para novos registros:
 - Regra de Negócio: [RN]
 
 **Status:** Aberto
-
+```
 ---
 
 # Conclusão
