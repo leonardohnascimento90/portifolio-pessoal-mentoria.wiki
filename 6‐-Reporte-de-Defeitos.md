@@ -190,10 +190,9 @@ Authorization: Bearer <token>
 - Padrão único de resposta de erro:
 
 {
-"message": "mensagem",
-"code": "ERROR_CODE"
+  "message": "mensagem",
+  "code": "ERROR_CODE"
 }
-
 
 **Resultado Atual:**  
 - Algumas respostas usam:
