@@ -158,7 +158,6 @@ Simular carga real de usuários e validar:
 
 ## Execução
 BASE_URL=http://localhost:3000 k6 run performance/tool-rental-api-test.js
-``` id="2ntd9g"
 
 ---
 
