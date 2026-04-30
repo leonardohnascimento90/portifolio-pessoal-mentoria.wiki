@@ -1,3 +1,5 @@
+[![Tests](https://img.shields.io/badge/tests-passing-brightgreen)]()
+[![Performance](https://img.shields.io/badge/performance-validated-blue)]()
 # Bem-vindo ao Wiki da Tool Rental API 🔧
 
 Projeto de Portfólio  
