@@ -64,6 +64,7 @@ A automação foi projetada para:
 
 # 8.4 Estrutura de Testes
 
+```bash
 tests/
 ├── auth.test.js
 ├── equipment.test.js
@@ -71,6 +72,7 @@ tests/
 
 performance/
 └── tool-rental-api-test.js
+```
 
 ---
 
