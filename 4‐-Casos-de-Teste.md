@@ -1,4 +1,4 @@
-# 4. Casos de Teste – Tool Rental API
+# 4. Casos de Teste
 
 Versão: 1.0  
 Data: 29 de abril de 2026  
